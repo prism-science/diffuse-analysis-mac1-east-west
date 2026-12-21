@@ -6,6 +6,8 @@ This repository contains the Jupyter notebooks used to analyze the processed dif
 
 Zielinski K, Meisburger S, Lu K, Bassim V, Holton J, Fraser JS, Ando N. (2026). Iterating diffuse scattering protocols in parallel leads to reproducible, high-quality data from Mac1. The Stacks. [DOI: 10.82153/hrpy-t681](https://doi.org/10.82153/hrpy-t681)
 
+The notebooks, source data, and figures in this version were regenerated from processing results obtained with mdx2 2.0.0 and DIALS 3.31.0. The figures as published in the article (mdx2 1.0.5, DIALS 3.27) remain available in the git history (commit `9eef11b`).
+
 It is a [DataLad](https://www.datalad.org) dataset. The processed data are taken from the companion repository [diffuse-processing-mac1-east-west](https://github.com/prism-science/diffuse-processing-mac1-east-west), included as the subdataset `processing/`. Large files are tracked with git-annex and are publicly available through anonymous access.
 
 ## Contents
